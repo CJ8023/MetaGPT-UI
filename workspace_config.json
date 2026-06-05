@@ -1,0 +1,15 @@
+{
+  "workspaces": [
+    {
+      "name": "默认工作区",
+      "path": "C:\\Users\\Cc_cJ\\Desktop\\workspace",
+      "is_default": true
+    },
+    {
+      "name": "MetaGPT",
+      "path": "D:\\AI\\MetaGPT\\test",
+      "is_default": false
+    }
+  ],
+  "current_workspace": "D:\\AI\\MetaGPT\\test"
+}
